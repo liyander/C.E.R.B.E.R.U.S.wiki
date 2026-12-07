@@ -1,7 +1,18 @@
 ### CERBERUS Wiki
 - [Home](Home)
+
+**Platform & Operations**
+- [Getting Started & Installation](Getting-Started-and-Installation)
+- [Dashboard & Monitoring](Dashboard-and-Monitoring)
+- [Investigation & Incident Workflow](Investigation-and-Incident-Workflow)
+- [Exposure, Patching & SSH Response](Exposure-Patching-and-SSH-Response)
+
+**AI Harness & Council**
 - [AI SOC Agent Harness](AI-Harness)
 - [AI SOC Council](AI-Council)
 - [Swarm, Subagents & Loops](Swarm-Subagents-and-Loops)
-- [SOC Operations & Integrations](SOC-Operations-and-Integrations)
+
+**Admin & Reference**
+- [Integrations, Alerting & Admin](Integrations-Alerting-and-Admin)
+- [Security Model & Architecture](Security-Model-and-Architecture)
 - [API & SSE Reference](API-Reference)
