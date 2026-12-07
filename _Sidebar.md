@@ -6,6 +6,7 @@
 - [Dashboard & Monitoring](Dashboard-and-Monitoring)
 - [Investigation & Incident Workflow](Investigation-and-Incident-Workflow)
 - [Exposure, Patching & SSH Response](Exposure-Patching-and-SSH-Response)
+- [Detection, Visual Intel & SOC Ops](Detection-Visual-Intel-and-Ops)
 
 **AI Harness & Council**
 - [AI SOC Agent Harness](AI-Harness)
